@@ -1,1 +1,7 @@
 *.csv
+.DS_Store
+.env
+.env.*
+*.pem
+*.pfx
+*.key
