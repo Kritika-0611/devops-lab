@@ -1,4 +1,3 @@
-# devops-lab
 
 # DevOps Lab
 
