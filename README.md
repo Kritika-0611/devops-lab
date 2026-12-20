@@ -1,39 +1,38 @@
+## Python Tenant Health Reporter
 
-# DevOps Lab
+An automated Microsoft Entra ID health reporting tool
+built using Python, MSAL and Microsoft Graph API.
 
-A hands-on learning repository for Azure, Microsoft 365,
-PowerShell, Python and DevOps automation.
+### Features
 
-## Tenant Health Reporter
+- App-only authentication using MSAL
+- Automatic API pagination
+- HTTP 429 throttling handling
+- Retry-After and exponential backoff
+- Maximum retry limits
+- MFA registration gap detection
+- Admin MFA registration gap detection
+- Guest inactivity reporting
+- CSV report generation
+- Mock-based API testing
 
-A PowerShell-based reporting tool using Microsoft Graph
-to identify:
+### Setup
 
-- Users without registered MFA
-- Administrators without registered MFA
-- Guest accounts flagged by the inactivity rule
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 
-## PowerShell Module
+Configure an Entra application with admin-consented
+User.Read.All and AuditLog.Read.All application
+permissions and appropriate tenant licensing.
 
-TenantHealth.psm1 provides two reusable functions:
+### Run
 
-- Get-MfaGaps
-- Get-StaleGuests
+python run_report.py
 
-## Technologies
+### Test
 
-- PowerShell 7
-- Microsoft Graph API
-- Microsoft Entra ID
-- Git and GitHub
+python test_graph_client.py
 
-## Security
-
-Credentials, certificates and generated tenant reports
-must not be committed to this repository.
-
-All exercises use a dedicated test tenant.
-
-## Project Status
-
-Currently under active development.
+Generated reports are stored locally in reports/.
+Credentials and tenant reports must not be committed.

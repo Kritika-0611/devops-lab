@@ -5,3 +5,13 @@
 *.pem
 *.pfx
 *.key
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated reports
+sample_mfa.json
+sample_report.txt
+reports/
