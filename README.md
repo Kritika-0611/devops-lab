@@ -368,7 +368,7 @@ The repository follows a feature-branch Git workflow:
 - [x] Unix command-line fundamentals
 - [x] Microsoft Intune API integration
 - [x] Device compliance reporting
-- [ ] HTML Tenant Health Dashboard
+- [x] HTML Tenant Health Dashboard
 - [ ] GitHub Actions and CI/CD
 - [ ] Azure infrastructure automation
 - [ ] Infrastructure as Code
@@ -383,6 +383,38 @@ The repository follows a feature-branch Git workflow:
 - Azure infrastructure automation
 - Automated security and compliance checks
 - Expanded unit test coverage
+
+
+### 6. HTML Tenant Health Dashboard
+
+A Python-generated HTML dashboard that consolidates Microsoft Entra ID and Intune security reports.
+
+Features:
+
+- Automated CSV data processing
+- Dynamic security summary cards
+- MFA registration gap reporting
+- Guest account review
+- Noncompliant device reporting
+- Reusable HTML table generation
+- HTML escaping for safe data rendering
+- Empty dataset handling
+- CSS-based dashboard styling
+
+Main file:
+
+- `generate_dashboard.py`
+
+Run the dashboard:
+
+```bash
+python generate_dashboard.py
+```
+
+The generated dashboard is saved locally at `reports/tenant-health.html`.
+
+Generate the source CSV reports before running the dashboard.
+
 
 ## Author
 
