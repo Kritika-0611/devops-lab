@@ -369,7 +369,9 @@ The repository follows a feature-branch Git workflow:
 - [x] Microsoft Intune API integration
 - [x] Device compliance reporting
 - [x] HTML Tenant Health Dashboard
-- [ ] GitHub Actions and CI/CD
+- [x] YAML fundamentals
+- [x] GitHub Actions
+- [x] Continuous Integration pipeline
 - [ ] Azure infrastructure automation
 - [ ] Infrastructure as Code
 - [ ] Monitoring and observability
@@ -427,3 +429,21 @@ GitHub: [Kritika-0611](https://github.com/Kritika-0611)
 ---
 
 This repository is an ongoing hands-on learning project designed to develop practical cloud engineering, automation, security, and DevOps skills.
+
+
+## Continuous Integration
+
+This repository uses GitHub Actions to automatically validate Python scripts.
+
+### CI Pipeline Features
+
+- Automated workflow execution on pushes and pull requests
+- Ubuntu-based GitHub-hosted runner
+- Python 3.12 environment configuration
+- Automatic dependency installation
+- Microsoft Graph API client testing
+- Intune device compliance mock testing
+
+Workflow: `.github/workflows/python-ci.yml`
+
+The pipeline executes mock-based tests without requiring live tenant credentials.
