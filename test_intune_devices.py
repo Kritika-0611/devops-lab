@@ -35,3 +35,13 @@ export_noncompliant(
     noncompliant,
     "reports/mock-noncompliant-devices.csv"
 )
+
+# Automated validation
+assert len(devices) == 6, "Incorrect total device count"
+assert len(compliant) == 3, "Incorrect compliant device count"
+assert len(noncompliant) == 2, "Incorrect noncompliant device count"
+assert len(other) == 2, "Incorrect other device count"
+
+assert len(compliant) + len(noncompliant) + len(other) == len(devices), "Device count mismatch"
+
+print("All Intune compliance assertions passed!")
