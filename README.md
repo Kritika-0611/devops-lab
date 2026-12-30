@@ -372,6 +372,7 @@ The repository follows a feature-branch Git workflow:
 - [x] YAML fundamentals
 - [x] GitHub Actions
 - [x] Continuous Integration pipeline
+- [x] Automated Testing and CI Quality Gates
 - [ ] Azure infrastructure automation
 - [ ] Infrastructure as Code
 - [ ] Monitoring and observability
@@ -447,3 +448,15 @@ This repository uses GitHub Actions to automatically validate Python scripts.
 Workflow: `.github/workflows/python-ci.yml`
 
 The pipeline executes mock-based tests without requiring live tenant credentials.
+
+### Automated Testing and CI Quality Gates
+
+- Automated Python assertions for Intune compliance counts.
+- Intentional CI failure testing.
+- Successful CI recovery after correcting assertions.
+- Branch protection for the main branch.
+- Required CI status checks before merging pull requests.
+
+Testing command:
+
+    python test_intune_devices.py
