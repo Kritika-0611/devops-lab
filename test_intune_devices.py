@@ -38,7 +38,7 @@ export_noncompliant(
 
 # Automated validation
 assert len(devices) == 6, "Incorrect total device count"
-assert len(compliant) == 3, "Incorrect compliant device count"
+assert len(compliant) == 2, "Incorrect compliant device count"
 assert len(noncompliant) == 2, "Incorrect noncompliant device count"
 assert len(other) == 2, "Incorrect other device count"
 
